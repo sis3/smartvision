@@ -103,7 +103,7 @@
                             <img src="{{ asset('assets/img/logo/Logo.png')}}" class="normal-logo" alt="Site Logo" width="200">
                         </a>
                     </div>
-                    <div class="header__nav">
+                    {{-- <div class="header__nav">
                         <nav class="main-menu">
                             <ul>
                                 <li class="menu-item">
@@ -124,7 +124,7 @@
                                 </span>
                             </button>
                         </div>
-                    </div>
+                    </div> --}}
                 </div>
             </div>
         </div>
