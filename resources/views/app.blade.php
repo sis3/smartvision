@@ -71,17 +71,17 @@
                     <div class="contact-meta">
                         <div class="contact-item">
                             <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
-                                    <a href="{{route('contact')}}">N'tomikorobougou près du GMS</a>
+                                    {{-- <a href="{{route('contact')}}">N'tomikorobougou près du GMS</a> --}}
                         </div>
                         <div class="contact-item">
                             <span class="icon"><i class="fa-solid fa-envelope"></i></span>
                             <span class="text">
-                                    <a href="{{route('contact')}}">contact@smartvision-ml.com</a>
+                                    {{-- <a href="{{route('contact')}}">contact@smartvision-ml.com</a> --}}
                             </span>
                         </div>
                         <div class="contact-item">
                             <span class="icon"><i class="fa-solid fa-phone"></i></span>
-                                    <a href="tel:+22378187300">+223 78-18-73-00 / 66 82 59 94</a>
+                                    {{-- <a href="tel:+22378187300">+223 78-18-73-00 / 66 82 59 94</a> --}}
                         </div>
                     </div>
                 </div>
